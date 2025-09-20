@@ -95,7 +95,7 @@ const AdminDashboard = () => {
         <Routes>
           <Route path="/" element={<Dashboard />} />
           <Route path="/program-studi" element={<ProgramStudi />} />
-          <Route path="/users" element={<Users />} />
+          <Route path="/users" element={<UsersManagement />} />
         </Routes>
       </div>
     </div>
