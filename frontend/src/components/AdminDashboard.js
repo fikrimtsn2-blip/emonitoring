@@ -397,8 +397,8 @@ const ProgramStudi = () => {
   );
 };
 
-// Users Component  
-const Users = () => {
+// UsersManagement Component  
+const UsersManagement = () => {
   const [users, setUsers] = useState([]);
   const [programStudi, setProgramStudi] = useState([]);
   const [loading, setLoading] = useState(true);
